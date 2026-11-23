@@ -3,12 +3,12 @@
 // client_reference_id (id utente Supabase) + email, che il webhook usa per attivare.
 
 export const CHECKOUT = {
-  mensile: "https://buy.stripe.com/7sY8wP3ON6Wxdjn16b4AU09",
-  annuale: "https://buy.stripe.com/00w5kD1GF1Cdenr9CH4AU0a",
+  mensile: "https://buy.stripe.com/6oU14ofe49mo2uq20C28200",
+  annuale: "https://buy.stripe.com/dRmeVe8PGbuw5GC20C28201",
   // "Percorso Elite": abbonamento annuale €135 che sblocca il Corso per la stagione
   // E regala 4 ore di coaching 1:1 (il Worker le carica da solo all'acquisto).
   // Dev'essere un link ABBONAMENTO (come l'annuale), non un pagamento una-tantum.
-  bundle: "https://buy.stripe.com/dRmdR9clj3Kl4MR6qv4AU0b",
+  bundle: "https://buy.stripe.com/5kQeVefe42Y04Cy7kW2B205",
 };
 
 export const PRICING = {
