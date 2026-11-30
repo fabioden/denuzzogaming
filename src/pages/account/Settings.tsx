@@ -9,8 +9,9 @@ import type { MemberContext } from "@/components/MemberLayout";
 // - Attivo: stato dell'abbonamento + gestione (Portale clienti Stripe per disdire/aggiornare carta).
 
 // Link del Portale clienti Stripe (self-service: disdici, aggiorna carta, ricevute).
-// Quando Fabio attiva il portale in Stripe, incolla qui il link "https://billing.stripe.com/p/login/...".
-const BILLING_PORTAL_URL = "https://billing.stripe.com/p/login/cNi3cv997gx75QV16b4AU00";
+// 30 nov 2026: portale del conto PERSONA FISICA (acct_1UewaRK0gZXa0jP1), dove vivono gli abbonamenti migrati.
+// Il vecchio link SRLS (...cNi3cv997gx75QV16b4AU00) mostrava solo la carta perche' il sub la' e' gia' in annullamento.
+const BILLING_PORTAL_URL = "https://billing.stripe.com/p/login/6oU14ofe49mo2uq20C2B200";
 
 export default function Settings() {
   const { user, profile, isActive } = useOutletContext<MemberContext>();
