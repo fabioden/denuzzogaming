@@ -110,7 +110,8 @@ export function AcademyOffer({ user }: { user?: BuyUser }) {
           tier="Mensile"
           price={PRICING.mensile.price}
           period={PRICING.mensile.period}
-          hint="Annulla quando vuoi"
+          hint={PRICING.mensile.hint}
+          badge={PRICING.mensile.badge}
         />
         <PlanCard
           base={CHECKOUT.annuale}
