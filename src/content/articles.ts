@@ -30,6 +30,186 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "fc-27-season-3-barclaysmen-jota-gratis-eroi-premier",
+    title: "FC 27 Season 3: Jota gratis per tutti, nuovi Eroi Premier e cosa fare subito",
+    description:
+      "FC 27: Diogo Jota Eroe 86 gratis fino al 2 gennaio, Season 3 Premier League Barclaysmen dal 4 dicembre con nuovi Eroi, token store, Hazard e Bale nel Season Pass. Cosa fare subito.",
+    category: "News",
+    date: "2026-12-03",
+    dateLabel: "3 Dicembre 2026",
+    readingTime: "6 min",
+    badge: "Season",
+    excerpt:
+      "Jota torna in FC 27 come Eroe gratis per tutti, e domani parte la Season 3 a tema Premier League. Ti dico cosa arriva, cosa è confermato rispetto ai leak e come muoverti dal primo giorno.",
+    body: `Due notizie in due giorni. Ieri EA ha riportato **Diogo Jota** in Ultimate Team con una carta Eroe **gratis per tutti**. Domani parte la **Season 3**, tutta dedicata alla **Premier League**. Ti dico cosa arriva e come muoverti.
+
+> ⚠️ Nota: i dettagli della Season 3 vengono dall'annuncio di EA ripreso dalla stampa di settore. L'Icona in arrivo e alcuni Eroi non sono ancora stati nominati ufficialmente.
+
+## Jota Eroe 86, gratis fino al 2 gennaio
+
+EA ha aggiunto **Diogo Jota** come **Eroe base 86**, con il benestare della sua famiglia. Arriva a ridosso del suo compleanno, il 4 dicembre.
+
+- **Come averlo:** basta **entrare in FC 27** durante l'evento. Insieme alla carta arrivano i tifo di **Portogallo, Liverpool, Wolves e Porto**.
+- **Fino a quando:** fino al **2 gennaio alle 19:00** italiane.
+
+Non serve altro: entra, prendilo e mettilo nel club. È un bel modo di ricordarlo.
+
+## Season 3: date e campagne
+
+La **Season 3, Premier League Barclaysmen**, parte **domani, 4 dicembre**, dura circa **sei settimane** e arriva fino al **15 gennaio**. Le campagne principali annunciate:
+
+- **Festive Showdowns:** dall'11 al 18 dicembre
+- **Winter Wildcards:** dal 18 dicembre al 1° gennaio
+- **Running Riot:** dal 1° all'8 gennaio
+
+Il **Team of the Year** resta nella Season 4.
+
+## I nuovi Eroi Premier
+
+Gli Eroi della campagna sono **sei carte 86**:
+
+- **Daniel Sturridge**
+- **Rafael van der Vaart**
+- **Morten Gamst Pedersen**
+- **Jay-Jay Okocha**
+- **Gilberto Silva**
+- **Tim Howard**
+
+Le carte salgono a **87 il 12 gennaio** e, con un'Evo da obiettivi, possono arrivare a **88**.
+
+In tutta la stagione arrivano **nove nuovi Eroi**: oltre a Sturridge, Van der Vaart e Pedersen, ci sono anche **Samir Nasri, Tugay Kerimoğlu e Leighton Baines**. EA aggiunge anche **un'Icona** alla classe del 2027, ma non ha ancora detto chi è.
+
+### Rispetto ai leak
+
+Nell'[articolo dell'11 novembre](/newsletter/fc-27-season-3-nuovi-eroi-icone-david-silva-jota) avevamo una lista di 12 nomi. Ad oggi risultano confermati **Jota, Sturridge, Van der Vaart, Pedersen, Nasri, Kerimoğlu e Baines**. Non ci sono ancora conferme per **David Silva, Defoe, Carrick, Hyypiä e Kolo Touré**. Silva era dato come Icona, e l'Icona della stagione non ha ancora un nome. Okocha, Gilberto Silva e Tim Howard invece nella lista non c'erano.
+
+## Token store, Season Pass e Gallery
+
+**Token store Premier League Barclaysmen:**
+
+- **21 giocatori**, tra cui Kerimoğlu, Nasri e Baines;
+- **8 pacchetti ripetibili**, gli stemmi di Aston Villa e Liverpool;
+- **Evo** per difesa, centrocampo e attacco.
+
+I token si guadagnano con **eventi live, obiettivi** e premi di **Rivals, Rush e Squad Battles**.
+
+**Season Pass:**
+
+- **gratis:** 10 tifo Premier League e **Eden Hazard** al livello 30;
+- **premium:** **Gareth Bale** al livello 30, più le carte FC Heritage di **Vardy, Giroud e Xhaka**.
+
+**Gallery:** nuovi set di Liga MX, Liga Portugal e Süper Lig, più un set Premier League da 10 giocatori. Nel negozio dei token Gallery arrivano tre Evo per i giocatori Hall of FUT base.
+
+C'è anche una novità sui progressi: in alcuni eventi live le partite **contro l'IA e online** sommano punti nello stesso conto, con gol, contrasti e intercetti. Le vittorie valgono di più e le difficoltà più alte danno moltiplicatori.
+
+## Cosa farei dal primo giorno
+
+1. **Prendi Jota adesso.** Entra nel gioco e riscattalo: non serve aspettare.
+2. **Non spendere i token subito.** Guarda prima tutto il negozio e scegli il giocatore che serve davvero alla tua squadra, non quello col nome più famoso.
+3. **Farma i token mentre giochi.** Rivals, Rush e Squad Battles li danno: fai quello che faresti comunque, ma con la testa all'obiettivo.
+4. **Hazard è gratis al livello 30.** Gioca gli obiettivi settimanali con costanza e ci arrivi senza fretta entro il 15 gennaio.
+5. **Non aprire pacchetti solo per gli Eroi Premier.** Le probabilità sono basse e salgono a 87 solo il 12 gennaio: valuta con calma a metà stagione.
+6. **Questa settimana c'è anche il TOTW 12**, guidato da **Raphinha 90**, nei pacchetti fino al 9 dicembre.
+
+## Il consiglio del coach
+
+La Season 3 è lunga e piena di carte gratis: chi gioca con regolarità e spende i token con criterio arriva a metà gennaio con una squadra molto più forte, senza buttare crediti. E con le Festive Showdowns e le Wildcards in arrivo, la differenza la farà come giochi nelle Weekend League delle feste. Se vuoi arrivarci preparato, 👉 **[prenota il tuo coaching qui](/coaching)**.
+
+Continua qui: [i leak sulla Season 3](/newsletter/fc-27-season-3-nuovi-eroi-icone-david-silva-jota), [la patch dei terzini](/newsletter/fc-27-patch-meta-novembre-terzini-cosa-cambia) e [come fare crediti dal day one](/newsletter/fc-27-come-fare-crediti-day-one-mercato-trading).
+
+---
+
+*Fonti: annuncio di EA riportato da [VGC](https://www.videogameschronicle.com/news/ea-sports-fc-is-marking-late-footballer-diogo-jotas-return-to-ultimate-team-by-giving-every-player-his-hero-card-for-free/) e [SportBible](https://sportbible.com/football/football-news/liverpool/ea-fc-27-diogo-jota-tribute-fifa-442991-20261202) per Jota, [ConsolePCGaming](https://consolepcgaming.com/ea-sports-fc-27-season-3-will-add-premier-league-heroes-and-flexible-fut-progression/) per la Season 3, [SoccerGaming](https://soccergaming.com/fc-27-totw-12-full-players-list-revealed) per il TOTW 12. Informazioni al 3 dicembre 2026: EA può cambiare date e contenuti.*`,
+    en: {
+      title: "FC 27 Season 3: Free Jota for Everyone, New Premier League Heroes and What to Do Now",
+      description:
+        "FC 27: free Diogo Jota 86 Hero until January 2, Season 3 Premier League Barclaysmen from December 4 with new Heroes, a token store, Hazard and Bale in the Season Pass. What to do right away.",
+      category: "News",
+      dateLabel: "December 3, 2026",
+      excerpt:
+        "Jota is back in FC 27 as a free Hero for everyone, and Season 3 starts tomorrow with a Premier League theme. I tell you what is coming, what is confirmed compared with the leaks and how to move from day one.",
+      body: `Two pieces of news in two days. Yesterday EA brought **Diogo Jota** back to Ultimate Team with a Hero card **free for everyone**. Tomorrow **Season 3** starts, fully dedicated to the **Premier League**. Here is what is coming and how to move.
+
+> ⚠️ Note: the Season 3 details come from EA's announcement as reported by the gaming press. The incoming Icon and some Heroes have not been officially named yet.
+
+## Jota 86 Hero, free until January 2
+
+EA has added **Diogo Jota** as an **86-rated base Hero**, with his family's blessing. It lands right before his birthday, on December 4.
+
+- **How to get it:** just **log into FC 27** during the event. The card comes with **Portugal, Liverpool, Wolves and Porto** tifos.
+- **Until when:** until **January 2 at 6pm GMT**.
+
+Nothing else needed: log in, claim it and keep it in your club. It is a nice way to remember him.
+
+## Season 3: dates and campaigns
+
+**Season 3, Premier League Barclaysmen**, starts **tomorrow, December 4**, lasts about **six weeks** and runs until **January 15**. The main announced campaigns:
+
+- **Festive Showdowns:** December 11 to 18
+- **Winter Wildcards:** December 18 to January 1
+- **Running Riot:** January 1 to 8
+
+**Team of the Year** stays in Season 4.
+
+## The new Premier League Heroes
+
+The campaign Heroes are **six 86-rated cards**:
+
+- **Daniel Sturridge**
+- **Rafael van der Vaart**
+- **Morten Gamst Pedersen**
+- **Jay-Jay Okocha**
+- **Gilberto Silva**
+- **Tim Howard**
+
+The cards go up to **87 on January 12** and, with an Evolution from objectives, can reach **88**.
+
+Across the whole season **nine new Heroes** arrive: besides Sturridge, Van der Vaart and Pedersen, there are also **Samir Nasri, Tugay Kerimoğlu and Leighton Baines**. EA is also adding **an Icon** to the 2027 class, but has not said who yet.
+
+### Compared with the leaks
+
+In the [November 11 article](/en/newsletter/fc-27-season-3-nuovi-eroi-icone-david-silva-jota) we had a list of 12 names. As of today **Jota, Sturridge, Van der Vaart, Pedersen, Nasri, Kerimoğlu and Baines** are confirmed. There is no confirmation yet for **David Silva, Defoe, Carrick, Hyypiä and Kolo Touré**. Silva was tipped as the Icon, and the season's Icon has no name yet. Okocha, Gilberto Silva and Tim Howard, on the other hand, were not on the list.
+
+## Token store, Season Pass and Gallery
+
+**Premier League Barclaysmen token store:**
+
+- **21 players**, including Kerimoğlu, Nasri and Baines;
+- **8 repeatable packs**, Aston Villa and Liverpool crests;
+- **Evolutions** for defence, midfield and attack.
+
+Tokens come from **live events, objectives** and **Rivals, Rush and Squad Battles** rewards.
+
+**Season Pass:**
+
+- **free:** 10 Premier League tifos and **Eden Hazard** at level 30;
+- **premium:** **Gareth Bale** at level 30, plus FC Heritage cards of **Vardy, Giroud and Xhaka**.
+
+**Gallery:** new Liga MX, Liga Portugal and Süper Lig sets, plus a 10-player Premier League set. The Gallery token store adds three Evolutions for base Hall of FUT players.
+
+There is also a progression change: in some live events, matches **against the AI and online** add points to the same total, with goals, tackles and interceptions. Wins are worth the most and higher difficulties give multipliers.
+
+## What I would do from day one
+
+1. **Claim Jota now.** Log in and grab it: no need to wait.
+2. **Do not spend tokens straight away.** Look at the whole store first and pick the player your squad really needs, not the most famous name.
+3. **Farm tokens while you play.** Rivals, Rush and Squad Battles give them: do what you would do anyway, with the goal in mind.
+4. **Hazard is free at level 30.** Play the weekly objectives consistently and you will get there without rushing before January 15.
+5. **Do not open packs just for the Premier League Heroes.** The odds are low and they only go up to 87 on January 12: reassess calmly mid-season.
+6. **This week there is also TOTW 12**, headlined by **Raphinha 90**, in packs until December 9.
+
+## The coach's take
+
+Season 3 is long and full of free cards: whoever plays consistently and spends tokens wisely reaches mid-January with a much stronger squad, without wasting coins. And with Festive Showdowns and Wildcards coming, the difference will be how you play in the holiday Weekend Leagues. If you want to get there prepared, 👉 **[book your coaching here](/en/coaching)**.
+
+Continue here: [the Season 3 leaks](/en/newsletter/fc-27-season-3-nuovi-eroi-icone-david-silva-jota), [the fullback patch](/en/newsletter/fc-27-patch-meta-novembre-terzini-cosa-cambia) and [how to make coins from day one](/en/newsletter/fc-27-come-fare-crediti-day-one-mercato-trading).
+
+---
+
+*Sources: EA's announcement as reported by [VGC](https://www.videogameschronicle.com/news/ea-sports-fc-is-marking-late-footballer-diogo-jotas-return-to-ultimate-team-by-giving-every-player-his-hero-card-for-free/) and [SportBible](https://sportbible.com/football/football-news/liverpool/ea-fc-27-diogo-jota-tribute-fifa-442991-20261202) for Jota, [ConsolePCGaming](https://consolepcgaming.com/ea-sports-fc-27-season-3-will-add-premier-league-heroes-and-flexible-fut-progression/) for Season 3, [SoccerGaming](https://soccergaming.com/fc-27-totw-12-full-players-list-revealed) for TOTW 12. Information as of December 3, 2026: EA may change dates and content.*`,
+    },
+  },
+  {
     slug: "fc-27-season-3-nuovi-eroi-icone-david-silva-jota",
     title: "FC 27, Season 3 dal 3 dicembre: David Silva, Jota e i nuovi Eroi in arrivo",
     description:
