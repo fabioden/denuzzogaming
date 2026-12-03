@@ -39,6 +39,9 @@ export const articles: Article[] = [
     dateLabel: "3 Dicembre 2026",
     readingTime: "6 min",
     badge: "Season",
+    heroImage: "/img/articles/fc-27-season-3-barclaysmen-jota-gratis-eroi-premier-hero.jpg",
+    heroAlt:
+      "EA FC 27 Season 3: Fabio Denuzzo davanti a uno stadio della Premier League con le nuove carte Eroe e la scritta Season 3 Nuovi Eroi",
     excerpt:
       "Jota torna in FC 27 come Eroe gratis per tutti, e domani parte la Season 3 a tema Premier League. Ti dico cosa arriva, cosa è confermato rispetto ai leak e come muoverti dal primo giorno.",
     body: `Due notizie in due giorni. Ieri EA ha riportato **Diogo Jota** in Ultimate Team con una carta Eroe **gratis per tutti**. Domani parte la **Season 3**, tutta dedicata alla **Premier League**. Ti dico cosa arriva e come muoverti.
@@ -126,6 +129,8 @@ Continua qui: [i leak sulla Season 3](/newsletter/fc-27-season-3-nuovi-eroi-icon
         "FC 27: free Diogo Jota 86 Hero until January 2, Season 3 Premier League Barclaysmen from December 4 with new Heroes, a token store, Hazard and Bale in the Season Pass. What to do right away.",
       category: "News",
       dateLabel: "December 3, 2026",
+      heroAlt:
+        "EA FC 27 Season 3: Fabio Denuzzo in front of a Premier League stadium with the new Hero cards and the title Season 3 New Heroes",
       excerpt:
         "Jota is back in FC 27 as a free Hero for everyone, and Season 3 starts tomorrow with a Premier League theme. I tell you what is coming, what is confirmed compared with the leaks and how to move from day one.",
       body: `Two pieces of news in two days. Yesterday EA brought **Diogo Jota** back to Ultimate Team with a Hero card **free for everyone**. Tomorrow **Season 3** starts, fully dedicated to the **Premier League**. Here is what is coming and how to move.
